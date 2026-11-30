@@ -1,0 +1,24 @@
+[server] glossary: コマンドで起動（uv run python -m app.mcp_server）
+[server] fetch: コマンドで起動（uvx mcp-server-fetch==2026.11.11 --no-readability-js）
+[server] aws: URL に接続（https://knowledge-mcp.global.api.aws）
+[model] gemini-3.5-flash-lite
+[tools] MCP サーバー（app\mcp_servers.json）
+第2回では、**「ファインチューニングとLoRA」**について学びます。
+
+### 主な内容
+- **事前学習とファインチューニングの違い**：ファインチューニングが向く場面や向かない場面の理解。
+- **SFT（教師ありファインチューニング）**：入力と出力のペアを用いた追加学習。
+- **PEFTとLoRA**：全パラメータを更新するのではなく、小さな低ランク行列だけを効率的に学習させる仕組み（LoRA）や、QLoRAとの関係。
+- **演習**：Google Colab上で小さなモデルをLoRAで学習させ、形式の遵守率や正解率がどう変わるかを体験します。
+
+（関連する回：第2回）
+
+--- trace ---
+[tool call]   glossary_get_lecture_summary({'lecture': 2})
+[tool return] glossary_get_lecture_summary -> # 第2回 ファインチューニングとLoRA
+
+## この回のねらい
+
+- 事前学習とファインチューニングの違い、ファインチューニングが向く場面と向かない場面を理解する
+- LoRAの考え方を理解し、Google Colab上で小さなモデルを…
+[usage] 入力 5,942 tokens / 出力 182 tokens / モデル応答 2 回
