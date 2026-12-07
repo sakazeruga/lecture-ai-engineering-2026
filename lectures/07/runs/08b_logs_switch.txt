@@ -1,0 +1,1 @@
+2026-12-07T06:46:01.198000+00:00 2026/12/07/[$LATEST]cae7f68506714844aaec0cd32a1cb068 Switching to the shared Bedrock role (temporary, for lecture 7): arn:aws:iam::<ACCOUNT_ID>:role/simplechat-shared-bedrock

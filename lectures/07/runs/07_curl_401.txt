@@ -1,0 +1,15 @@
+HTTP/2 401 
+content-type: application/json
+content-length: 26
+date: Mon, 07 Dec 2026 06:41:18 GMT
+x-amz-apigw-id: IAI6UHHnoAMEPRg=
+x-amzn-requestid: ffb32cb8-8e6c-4a78-8d06-deaf5d253e12
+access-control-allow-origin: *
+access-control-allow-headers: Content-Type,X-Amz-Date,Authorization,X-Api-Key,X-Amz-Security-Token
+x-amzn-errortype: UnauthorizedException
+x-cache: Error from cloudfront
+via: 1.1 43b8026a7fb53679326157037d5fafae.cloudfront.net (CloudFront)
+x-amz-cf-pop: SIN2-P8
+x-amz-cf-id: NzeE-3lJzrGJam_zG9yvkxTij9hMzmgZKbAoGGgIa3K92dzMpXvkcw==
+
+{"message":"Unauthorized"}
