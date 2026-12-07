@@ -1,0 +1,22 @@
+[server] glossary: コマンドで起動（uv run python -m app.mcp_server）
+[server] fetch: コマンドで起動（uvx mcp-server-fetch==2026.11.11 --no-readability-js）
+[model] gemini-3.5-flash-lite
+[tools] MCP サーバー（app\mcp_servers.json）
+ご提示いただいた Model Context Protocol (MCP) の公式サイトの冒頭内容を、3行に日本語で要約しました。
+
+* MCP（Model Context Protocol）は、AIアプリケーションと外部システム（データソース、ツール、ワークフロー）を接続するためのオープンソースの標準規格です。
+* 例えるなら「AIのためのUSB-Cポート」のようなもので、多様なデバイスやシステムを標準的な方法で接続できるようにします。
+* これにより、開発者は連携の手間を削減でき、AIエージェントやアプリはより高度なデータアクセスやタスク実行が可能になります。
+
+--- trace ---
+[tool call]   fetch_fetch({'url': 'https://modelcontextprotocol.io/'})
+[tool return] fetch_fetch -> Contents of https://modelcontextprotocol.io/:
+> ## Documentation Index
+> Fetch the complete documentation index at: http…
+[usage] 入力 2,230 tokens / 出力 146 tokens / モデル応答 2 回
+
+--- stderr ---
+HTTP Request: GET https://modelcontextprotocol.io/robots.txt "HTTP/1.1 200 OK"
+HTTP Request: GET https://modelcontextprotocol.io/ "HTTP/1.1 307 Temporary Redirect"
+HTTP Request: GET https://modelcontextprotocol.io/robots.txt "HTTP/1.1 200 OK"
+HTTP Request: GET https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro.md "HTTP/1.1 200 OK"
