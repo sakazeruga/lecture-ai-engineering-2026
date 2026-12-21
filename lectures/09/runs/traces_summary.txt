@@ -1,0 +1,71 @@
+q01 宿題の「3レベル」とは何ですか？
+  [tool call] keyword_search({"query": "3レベル"}) -> 5件: 第6回 演習講義資料‗予習用 / 第6回 演習講義資料 / 第5回 演習講義資料‗予習用 / 第3回 演習講義資料 予習用 / 第3回 演習講義資料
+  [tool call] keyword_search({"query": "homework-levels glossary json"}) -> 5件: 第3回 演習講義資料 予習用 / 第3回 演習講義資料 / 第一回 　演習資料 / 第一回 　演習資料 / 第6回 宿題解説資料
+  [answer basis] grounded 申告2 / 採用2 / 外した0
+  [citations] 第5回 演習講義資料‗予習用 / 第3回 演習講義資料 予習用
+  [answer] 242字 5.3秒 入力12,609 / 出力263
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
+q02 前の回までの作業が終わっていないとき、演習用のブランチを講座の開始時点から作り直すコマンドは？
+  [tool call] keyword_search({"query": "演習用 ブランチ 作り直す コマンド"}) -> 5件: 第8回_演習資料 / 第8回 演習資料_予習用 / 第8回 文字起こし資料 / 第7回 文字起こし資料 / 第6回 演習講義資料‗予習用
+  [answer basis] grounded 申告1 / 採用1 / 外した0
+  [citations] 第8回_演習資料
+  [answer] 520字 3.8秒 入力7,749 / 出力328
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
+q03 LoRAでは、何を固定して何を学習しますか？QLoRAは何を加えますか？
+  [tool call] keyword_search({"query": "LoRA QLoRA 固定 学習"}) -> 5件: 第5回 演習資料 / 第5回 演習資料 / 第5回 演習資料 / 第5回 演習資料 / 第5回 演習資料
+  [tool call] keyword_search({"query": "LoRA QLoRA 第2回"}) -> 5件: 第5回 演習資料 / 第5回 演習資料 / 第5回 演習資料 / 第5回 演習資料 / 第5回 演習資料
+  [tool call] keyword_search({"query": "\"lec02-main-p052\""}) -> 3件: 第5回 演習資料 / 第5回 演習資料 / 第5回 演習講義資料‗予習用
+  [tool call] keyword_search({"query": "LoRA QLoRA 4bit 差分"}) -> 5件: 第5回 演習資料 / 第5回 演習資料 / 第5回 演習講義資料‗予習用 / 第二回　講義資料 / 第二回　講義資料
+  [answer basis] grounded 申告2 / 採用2 / 外した0
+  [citations] 第5回 演習資料 / 第二回　講義資料
+  [answer] 539字 8.7秒 入力25,742 / 出力505
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
+q04 第3回と第5回の演習の違いは？
+  [tool call] keyword_search({"query": "第3回 演習 第5回 演習"}) -> 5件: 第6回 演習講義資料‗予習用 / 第二回　講義資料 / 第8回_講義資料 / 第8回_講義資料 / 第8回_講義資料
+  [tool call] keyword_search({"query": "第3回 演習 第5回 演習 違い"}) -> 5件: 第6回　宿題 / 第6回 演習講義資料‗予習用 / 第6回 演習講義資料‗予習用 / 第6回 演習講義資料‗予習用 / 第6回 演習講義資料
+  [tool call] keyword_search({"query": "第5回 演習"}) -> 5件: 第8回_講義資料 / 第8回_講義資料 / 第8回 講義資料_予習用 / 第6回 演習講義資料‗予習用 / 第6回 演習講義資料‗予習用
+  [tool call] keyword_search({"query": "第5回 講義 演習"}) -> 5件: 第5回 演習資料 / 第5回 演習資料 / 第5回 演習資料 / 第5回 演習講義資料‗予習用 / 第5回 演習講義資料‗予習用
+  [answer basis] grounded 申告2 / 採用2 / 外した0
+  [citations] 第二回　講義資料 / 第5回 演習資料
+  [answer] 338字 6.9秒 入力35,379 / 出力385
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
+q05 第7回でデプロイするチャットアプリで、画面の配信と利用者の認証に使うAWSのサービスは？
+  [tool call] keyword_search({"query": "第7回 デプロイ チャットアプリ 画面の配信 利用者の認証 AWS サービス"}) -> 5件: 第8回_講義資料 / 第8回 講義資料_予習用 / 第8回 文字起こし資料 / AIE2026_最終課題_全体概要 / 第7回 講義・演習資料
+  [tool call] keyword_search({"query": "第7回 画面の配信 利用者の認証 AWS サービス"}) -> 5件: AIE2026_最終課題_全体概要 / 第8回_講義資料 / 第8回 講義資料_予習用 / 第8回 文字起こし資料 / 第7回 講義・演習資料
+  [answer basis] grounded 申告1 / 採用1 / 外した0
+  [citations] 第7回 講義・演習資料
+  [answer] 327字 5.0秒 入力13,464 / 出力270
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
+q06 第7回の片付けで、Terraformのstateを保存したS3バケットを削除するには何を実行しますか？
+  [tool call] keyword_search({"query": "Terraform state S3 バケット 削除"}) -> 5件: 第7回 講義・演習資料 / 第7回 講義・演習資料 / 第7回 文字起こし資料 / 第7回 文字起こし資料 / 第7回 文字起こし資料
+  [tool call] keyword_search({"query": "片付け 削除 destroy"}) -> 5件: 第7回 講義・演習資料 / 第3回 講義資料 / 第8回 文字起こし資料 / 第7回 講義・演習資料 / 第7回 講義・演習資料
+  [tool call] keyword_search({"query": "\"lectures/07\""}) -> 2件: 第7回 講義・演習資料 / 第7回 文字起こし資料
+  [tool call] keyword_search({"query": "terraform destroy"}) -> 5件: 第7回 文字起こし資料 / 第7回 講義・演習資料 / 第7回 講義・演習資料 / 第7回 講義・演習資料 / 第7回 講義・演習資料
+  [answer basis] grounded 申告1 / 採用1 / 外した0
+  [citations] 第7回 講義・演習資料
+  [answer] 301字 7.8秒 入力29,558 / 出力286
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
+q07 第8回の品質ゲートの段階0と段階1は何が違いますか？
+  [tool call] keyword_search({"query": "品質ゲート 段階0 段階1 第8回"}) -> 5件: 第8回_講義資料 / 第8回_講義資料 / 第8回_講義資料 / 第8回_演習資料 / 第8回 講義資料_予習用
+  [answer basis] grounded 申告2 / 採用2 / 外した0
+  [citations] 第8回_講義資料 / 第8回_演習資料
+  [answer] 612字 11.4秒 入力6,984 / 出力469
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
+q08 MCPサーバーの設定ファイルで、commandを書く場合とurlを書く場合の違いは？
+  [tool call] keyword_search({"query": "MCP サーバー 設定 command url"}) -> 5件: 第6回　宿題 / 第6回 演習講義資料‗予習用 / 第6回 演習講義資料‗予習用 / 第6回 演習講義資料‗予習用 / 第6回 演習講義資料
+  [answer basis] grounded 申告1 / 採用1 / 外した0
+  [citations] 第6回 演習講義資料‗予習用
+  [answer] 557字 9.8秒 入力7,705 / 出力367
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
+q09 LLM-as-a-Judgeで、採点が「要確認（unsure）」になるのはどういうときで、一致率の計算ではどう扱いますか？
+  [tool call] keyword_search({"query": "LLM-as-a-Judge 要確認 unsure 一致率"}) -> 5件: 第4回 演習講義資料 予習用 / 第4回 演習講義資料 / 第4回 宿題解説資料 / 第4回宿題資料 / 第4回宿題資料
+  [answer basis] grounded 申告2 / 採用2 / 外した0
+  [citations] 第4回 演習講義資料 予習用 / 第4回 演習講義資料
+  [answer] 747字 10.2秒 入力7,431 / 出力523
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
+q10 宿題の締切はいつまでですか？
+  [tool call] keyword_search({"query": "宿題 締切 期限"}) -> 5件: 受講の手引き Student Guide / 受講の手引き Student Guide / 第8回　宿題 / 第8回_演習資料 / 第8回 文字起こし資料
+  [answer basis] grounded 申告1 / 採用1 / 外した0
+  [citations] 第8回　宿題
+  [answer] 276字 9.8秒 入力5,133 / 出力238
+  [versions] {"model": "gemini-3.5-flash-lite", "system_prompt_sha256": "761a034bdf7d", "index": {"path": "data\\index.sqlite", "modified_at": "2026-12-21T13:42:11+09:00"}}
