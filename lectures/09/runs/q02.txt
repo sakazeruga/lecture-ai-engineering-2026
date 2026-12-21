@@ -1,0 +1,19 @@
+Q: 前の回までの作業が終わっていないとき、演習用のブランチを講座の開始時点から作り直すコマンドは？
+
+コース『AIエンジニアリング実践講座2026』（例：第8回演習資料など）によると、前の回までの作業が終わっておらず、講座の開始時点（例えば `lec08-start` タグなど）からブランチを作り直す場合は、ターミナルで以下のコマンドを上から順に実行します。
+
+（※以下の `lec08` や `lec08-start` の部分は、対象とする回に応じて適宜読み替えてください）
+
+```bash
+git fetch -f https://github.com/matsuolab/lecture-ai-engineering-2026.git tag [対象の開始タグ名]
+git switch -c [作成するブランチ名] [対象の開始タグ名]
+uv sync --frozen
+```
+
+第8回を例に挙げると、以下のようになります。
+
+```bash
+git fetch -f https://github.com/matsuolab/lecture-ai-engineering-2026.git tag lec08-start
+git switch -c lec08 lec08-start
+uv sync --frozen
+```
